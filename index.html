@@ -112,7 +112,7 @@
       </span>
     </div>
   </div>
-  <p class="relogio">atualizado às 19:00</p>
+  <p class="relogio">atualizado às 07:12</p>
 </header>
 
     <section class="bloco neutro" data-bloco="Entrada">
@@ -156,7 +156,7 @@
         <span class="lupa">ver processos</span>
         <p class="valor">12</p>
         <p class="rotulo">Recursos judiciais</p>
-        <span class="hoje">+1 hoje</span>
+        <span class="hoje vazio">—</span>
       </article>
       <article class="cartao andamento" data-marco="Peticionamentos judiciais">
         <span class="lupa">ver processos</span>
@@ -218,13 +218,13 @@
         <span class="lupa">ver processos</span>
         <p class="valor">19</p>
         <p class="rotulo">Arquivados sem direito</p>
-        <span class="hoje">+19 hoje</span>
+        <span class="hoje vazio">—</span>
       </article>
       <article class="cartao ruim" data-marco="Arquivados provisoriamente">
         <span class="lupa">ver processos</span>
         <p class="valor">7</p>
         <p class="rotulo">Arquivados provisoriamente</p>
-        <span class="hoje">+7 hoje</span>
+        <span class="hoje vazio">—</span>
       </article></div>
     </section>
 <footer>Cada número conta o marco no dia em que aconteceu, independente de quando o contrato foi assinado.
@@ -258,7 +258,7 @@ const INDICE = {"2026-01-05":{"Distribui\u00e7\u00f5es judiciais":[0,1,2,3,4],"C
 // Quem é cada processo. Vem VAZIO na versão pública — e é a ausência desta
 // lista que impede a página publicada de mostrar nome de cliente.
 const PROCESSOS = [];
-const HOJE = "2026-12-30";
+const HOJE = "2026-12-31";
 const MESES = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
 
 const cartoes = [...document.querySelectorAll(".cartao")];
